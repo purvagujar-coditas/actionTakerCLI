@@ -1,0 +1,22 @@
+# actiontrack local storage
+data/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+
+# Web app
+node_modules/
+server/dist/
+client/dist/
+.env
+
+# Claude Code local settings
+.claude/settings.local.json
