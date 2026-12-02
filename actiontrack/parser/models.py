@@ -4,9 +4,9 @@ from dataclasses import dataclass
 from datetime import date
 
 from actiontrack.domain import Person
+from actiontrack.domain.models import DATE_FROM_FILENAME, DATE_FROM_HEADER
 
-DATE_FROM_HEADER = "header"
-DATE_FROM_FILENAME = "filename"
+__all__ = ["DATE_FROM_FILENAME", "DATE_FROM_HEADER", "BodyLine", "Malformed", "ParsedNote"]
 
 
 @dataclass(frozen=True)
